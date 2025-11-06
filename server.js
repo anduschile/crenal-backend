@@ -200,8 +200,12 @@ app.get('/api/records/summary', (req, res) => {
         });
     });
 });
-
+// si usas Express
+app.get('/', (req, res) => {
+  res.send('API funcionando — cr e n a l backend');
+});
 // Start the server
 app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
 });
+
